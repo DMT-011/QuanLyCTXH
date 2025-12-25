@@ -1,0 +1,14 @@
+D:\WorkSpace (Dev)\C#\QuanLyHoatDongCTXH\bin\Debug\net8.0\QuanLyHoatDongCTXH.exe
+D:\WorkSpace (Dev)\C#\QuanLyHoatDongCTXH\bin\Debug\net8.0\QuanLyHoatDongCTXH.deps.json
+D:\WorkSpace (Dev)\C#\QuanLyHoatDongCTXH\bin\Debug\net8.0\QuanLyHoatDongCTXH.runtimeconfig.json
+D:\WorkSpace (Dev)\C#\QuanLyHoatDongCTXH\bin\Debug\net8.0\QuanLyHoatDongCTXH.dll
+D:\WorkSpace (Dev)\C#\QuanLyHoatDongCTXH\bin\Debug\net8.0\QuanLyHoatDongCTXH.pdb
+D:\WorkSpace (Dev)\C#\QuanLyHoatDongCTXH\obj\Debug\net8.0\QuanLyHoatDongCTXH.GeneratedMSBuildEditorConfig.editorconfig
+D:\WorkSpace (Dev)\C#\QuanLyHoatDongCTXH\obj\Debug\net8.0\QuanLyHoatDongCTXH.AssemblyInfoInputs.cache
+D:\WorkSpace (Dev)\C#\QuanLyHoatDongCTXH\obj\Debug\net8.0\QuanLyHoatDongCTXH.AssemblyInfo.cs
+D:\WorkSpace (Dev)\C#\QuanLyHoatDongCTXH\obj\Debug\net8.0\QuanLyHoatDongCTXH.csproj.CoreCompileInputs.cache
+D:\WorkSpace (Dev)\C#\QuanLyHoatDongCTXH\obj\Debug\net8.0\QuanLyHoatDongCTXH.dll
+D:\WorkSpace (Dev)\C#\QuanLyHoatDongCTXH\obj\Debug\net8.0\refint\QuanLyHoatDongCTXH.dll
+D:\WorkSpace (Dev)\C#\QuanLyHoatDongCTXH\obj\Debug\net8.0\QuanLyHoatDongCTXH.pdb
+D:\WorkSpace (Dev)\C#\QuanLyHoatDongCTXH\obj\Debug\net8.0\QuanLyHoatDongCTXH.genruntimeconfig.cache
+D:\WorkSpace (Dev)\C#\QuanLyHoatDongCTXH\obj\Debug\net8.0\ref\QuanLyHoatDongCTXH.dll
